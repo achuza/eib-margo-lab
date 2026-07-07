@@ -1,0 +1,23 @@
+routes:
+  config:
+  - destination: 0.0.0.0/0
+    metric: 100
+    next-hop-address: 172.22.254.253
+    next-hop-interface: eth0
+    table-id: 254
+dns-resolver:
+  config:
+    server:
+    - 172.22.254.253
+interfaces:
+- name: eth0
+  type: ethernet
+  state: up
+  ipv4:
+    address:
+    - ip: 172.22.254.150
+      prefix-length: 16
+    dhcp: false
+    enabled: true
+  ipv6:
+    enabled: false

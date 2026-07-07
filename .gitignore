@@ -1,0 +1,7 @@
+_build/
+base-images/
+*.iso
+*.raw
+.DS_Store
+.claude/
+kubernetes/manifests/99-tls-secrets.yaml

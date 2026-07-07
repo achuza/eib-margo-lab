@@ -1,0 +1,30 @@
+commissioning:
+  acceptIgnitionEULA: true
+  edition: "standard"
+
+gateway:
+  resources:
+    limits:
+      cpu: 2000m
+      memory: 4Gi
+    requests:
+      cpu: 500m
+      memory: 2Gi
+
+  dataVolumeStorageSize: 10Gi
+
+  publicAddress:
+    host: ignition.nublarranch.com
+    http: 80
+    https: 443
+
+service:
+  type: ClusterIP
+
+ingress:
+  enabled: true
+  className: traefik
+  hostOverride: ignition.nublarranch.com
+  tls:
+    enabled: true
+    secretName: tls-ignition-ingress

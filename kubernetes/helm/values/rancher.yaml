@@ -1,0 +1,8 @@
+hostname: margo-rancher.nublarranch.com
+bootstrapPassword: "foobar"
+replicas: 1
+ingress:
+  tls:
+    source: secret
+privateCA: false
+global.cattle.psp.enabled: "false"
