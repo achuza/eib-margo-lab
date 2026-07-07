@@ -13,6 +13,7 @@ interfaces:
 - name: eth0
   type: ethernet
   state: up
+  mac-address: 34:8A:B1:4B:16:E3
   ipv4:
     address:
     - ip: 172.22.254.152
